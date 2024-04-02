@@ -4,6 +4,7 @@ En cuanto a los *stakeholders* nos encontramos que el estado actual es de "invol
 ![stakeholders](https://github.com/ELGRANJ2014/INF225P201G21/assets/128939926/22f65ab5-b83d-4485-9c5c-4fa92de61bed)
 
 En cuanto a las oportunidades, nos encontramos en un estado de "Viable", ya que estas ya fueron identificadas, se identificó una solución que cumpla con los requisitos de los *stakeholders* y se estableció el valor que conlleva la solución propuesta, además del impacto de la solución, el valor del sistema y los criterios de aceptación del proyecto que también han sido definidos. Por lo que ahora falta construir la solución como se había planteado, identificar los riesgos que existan y determinar si la solución es viable.
+
 ![oportunities_1](https://github.com/ELGRANJ2014/INF225P201G21/assets/128939926/d6f2b7d8-2830-4c74-ae0c-30a76774bf18) 
 ![oportunities_2](https://github.com/ELGRANJ2014/INF225P201G21/assets/128939926/a67a2c62-0134-4fd9-8a41-929e10b60f53)
 
