@@ -7,7 +7,9 @@ A continuación se expondrán los riesgos identificados por el equipo y los mét
 **Medidas de mitigación:** mejorar nuestra comunicación conversando nuestros avances y como pensamos abordar las necesidades solicitadas.
 
 Impacto: alto
+
 Probabilidad de ocurrencia: media
+
 Estado del riesgo: activo
 
 2.
@@ -17,7 +19,9 @@ Estado del riesgo: activo
 **Medidas de mitigación:** dividir las necesidades en partes pequeñas y conversar sobre cada una de las partes en grupo para entenderlas mejor para que se nos ocurran buenas ideas.
 
 Impacto: medio
+
 Probabilidad de ocurrencia: bajo
+
 Estado del riesgo: activo
 
 3.
@@ -26,5 +30,7 @@ Estado del riesgo: activo
 **Medidas de mitigación:** programar reuniones frecuentes con el cliente para tener una retroalimentación más acertada del software creado.
 
 Impacto: alto
+
 Probabilidad de ocurrencia: bajo
+
 Estado del riesgo: mitigado y no activo
