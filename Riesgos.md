@@ -33,4 +33,4 @@ Impacto: alto
 
 Probabilidad de ocurrencia: bajo
 
-Estado del riesgo: mitigado y no activo
+Estado del riesgo: mitigado (ya que las reuniones con el cliente ya están programadas y se van a realizar los días estipulados)
