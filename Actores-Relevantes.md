@@ -9,7 +9,7 @@ Luego de la conversación con la cliente, hemos encontrado los siguientes actore
 
 * Jefe de la unidad
 
-Es el encargado de supervisar, gestionar y administrar el buen funcionamiento de la toma de imágenes
+Es el encargado de supervisar, gestionar y administrar el buen funcionamiento de la toma de imágenes, además, puede ver los exámenes de los pacientes
 
 * Secretaria de rayos x
 
@@ -19,7 +19,7 @@ Facilitar todos los componentes necesarios al jefe de la unidad, gestiona horas
 
 * Médico Radiólogo
 
-Ambos se preocupan de la toma de exámenes, pueden estar en diferentes estados (trabajando, licencia, etc), pueden ver los exámenes de los pacientes
+Ambos se preocupan de la toma de exámenes, pueden estar en diferentes estados (trabajando, licencia, etc), también pueden ver los exámenes de los pacientes
 
 * Tens de la unidad
 
