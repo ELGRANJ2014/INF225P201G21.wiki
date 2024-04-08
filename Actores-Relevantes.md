@@ -19,7 +19,7 @@ Facilitar todos los componentes necesarios al jefe de la unidad, gestiona horas
 
 * Médico Radiólogo
 
-Ambos se preocupan de la toma de exámenes, pueden estar en diferentes estados (trabajando, licencia, etc)
+Ambos se preocupan de la toma de exámenes, pueden estar en diferentes estados (trabajando, licencia, etc), pueden ver los exámenes de los pacientes
 
 * Tens de la unidad
 
