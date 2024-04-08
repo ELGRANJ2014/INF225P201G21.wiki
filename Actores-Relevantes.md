@@ -5,6 +5,8 @@ Los actores relevantes son:
 
 * [Volver al Inicio](Proyecto-Software-de-Toma-de-Horas)
 
+---------------- Edit: ----------------
+
 Luego de la conversación con la cliente, hemos encontrado los siguientes actores relevantes:
 
 * Jefe de la unidad
