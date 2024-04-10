@@ -31,3 +31,6 @@
 * Que cada persona tenga su propia cuenta de acceso.
 * Que quede registro de las acciones de cada usuario.
 * Que con el RUT de la persona se pueda buscar si tiene citas pendientes.
+
+# Explicación del proceso (beta)
+Un paciente recurre al centro de salud y la secretaria o un técnico le agenda una hora, la cual debe estar sujeta a la disponibilidad de horas de cada equipo de toma de imágenes. El jefe de la unidad debe poder gestionar las horas y, en caso de ser necesario, poder generar sobre cupo. Es necesario que se puedan hacer cambios o anular las horas fácilmente. Que los pacientes puedan administrar sus horas. 
