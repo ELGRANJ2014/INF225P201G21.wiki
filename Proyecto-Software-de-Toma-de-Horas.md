@@ -8,11 +8,27 @@ Integrantes:
 Objetivo:
 - Digitalizar el sistema de reserva de horas para exámenes, de tal forma que los errores que se cometen por ocupar el método manual sean mitigados, además de proporcionar un sistema más eficiente y de mayor acceso.
 
+-----------------Edit-----------------
+
+Objetivo(Ingeniería de Software):
+- Crear un sistema de reserva de horas para exámenes, que agilice el funcionamiento del sistema, tanto para funcionarios como pacientes, simplificando el proceso e incorporando herramientas que mejoren la experiencia de uso.
+
+--------------------------------------
 
 Criterios de éxito:
 - El software desarrollado sea eficiente y de rápido acceso
 - El resultado final resulte útil, por lo que este será ocupado
 - El producto cumpla con todos los requisitos planteados por el cliente
+
+-----------------Edit-----------------
+
+Criterios de éxito(Ingeniería de Software):
+- El sistema sea simple de usar
+- Las funcionalidades son accedidas y ocupadas por los usuarios correspondientes
+- El sistema sea escalable a las dimensiones requeridas por el cliente
+
+--------------------------------------
+
 
 Recursos y otros:
 
