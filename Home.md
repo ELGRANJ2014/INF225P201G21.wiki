@@ -15,4 +15,4 @@ Welcome to the INF225P201G21 wiki!
 * Identificamos los actores relevantes.
 * Actualizamos el diagrama de contexto y el modelo de dominio.
 * Incluimos el proceso descrito por el cliente.
-* **falta las HUs y el desarrollo de una de estas**
+* Creamos la [HU 4](https://github.com/ELGRANJ2014/INF225P201G21/issues/4)
