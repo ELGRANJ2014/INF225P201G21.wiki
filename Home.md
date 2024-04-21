@@ -13,6 +13,6 @@ Welcome to the INF225P201G21 wiki!
 ## H2
 * Actualizamos los objetivos y criterios de éxito.
 * Identificamos los actores relevantes.
-* Actualizamos el diagrama de contexto y el modelo de dominio.
-* Incluimos el proceso descrito por el cliente.
-* Creamos la [HU 4](https://github.com/ELGRANJ2014/INF225P201G21/issues/4) y la [HU 5](https://github.com/ELGRANJ2014/INF225P201G21/issues/5)
+* Actualizamos el [diagrama de contexto](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Diagrama-de-Contexto) y [el modelo de dominio](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Modelo-de-Dominio).
+* Incluimos el [proceso descrito por el cliente](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Proceso-descrito-por-el-cliente).
+* Creamos la [HU 4](https://github.com/ELGRANJ2014/INF225P201G21/issues/4) y la [HU 5](https://github.com/ELGRANJ2014/INF225P201G21/issues/5) y empezamos a trabajar sobre la primera
