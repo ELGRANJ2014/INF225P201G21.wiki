@@ -33,4 +33,37 @@
 * Que con el RUT de la persona se pueda buscar si tiene citas pendientes.
 
 # Explicación del proceso (beta)
-Un paciente recurre al centro de salud y la secretaria o un técnico le agenda una hora, la cual debe estar sujeta a la disponibilidad de horas de cada equipo de toma de imágenes. El jefe de la unidad debe poder gestionar las horas y, en caso de ser necesario, poder generar sobre cupo. Es necesario que se puedan hacer cambios o anular las horas fácilmente. Que los pacientes puedan administrar sus horas. 
+Un paciente recurre al centro de salud y la secretaria o un técnico le agenda una hora, la cual debe estar sujeta a la disponibilidad de horas de cada equipo de toma de imágenes. El jefe de la unidad debe poder gestionar las horas y, en caso de ser necesario, poder generar sobre cupo. Es necesario que se puedan hacer cambios o anular las horas fácilmente. Que los pacientes puedan administrar sus horas.
+## Actores
+### Jefe de unidad
+* Planifica, dirige y controla el cumplimiento de las funciones de imagenología.
+* Gestiona el flujo de trabajo (disponibilidad, vacaciones, licencias médicas y permisos administrativos del personal) y el mantenimiento de los equipos.
+### Secretaria de unidad
+* Colaborar en la atención de pacientes (agendar horas) y funcionarios.
+### Tecnólogo médico
+* Ejecutar exámenes y procedimientos para el diagnóstico clínico.
+* Tratamientos específicos.
+### Médico radiólogo
+* Encargado de diagnosticar y tratar diversas condiciones utilizando los distintos exámenes.
+### TENS
+* Asistir a tecnólogos y radiólogos de la unidad de imagenología.
+* Apoyar en el proceso de obtención de horas por parte de los pacientes (agendar horas).
+* Generar una estadística diaria de los pacientes atendidos.
+* Generar origen de la solicitud de los exámenes.
+### Paciente
+* Gestionar su hora.
+### Sistema
+Debe permitir...
+* Que cada equipo de toma de imágenes cuente con una agenda propia de horas para entregar a los pacientes.
+* Que se puedan realizar estadísticas.
+* Que las secretarias y TENS puedan agendar horas.
+* Que el jefe de unidad pueda gestionar las horas y que pueda generar sobrecupos.
+* Que se puedan realizar cambios en las horas o anularlas.
+* Que los pacientes puedan gestionar sus propias horas.
+* Que el resultado de las imágenes quede guardado asociado al RUT de los pacientes.
+* Que tenga la capacidad de resguardar los datos de los pacientes y del servicio.
+* Ver la disponibilidad del personal.
+* Que se generen recordatorios de citas.
+* Que cada persona tenga su cuenta de acceso.
+* Que quede registro de las acciones de cada usuario.
+* Que se puedan ver citas pendientes con el RUT del paciente.
