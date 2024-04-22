@@ -16,6 +16,6 @@ Welcome to the INF225P201G21 wiki!
 * Actualizamos el [diagrama de contexto](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Diagrama-de-Contexto) y [el modelo de dominio](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Modelo-de-Dominio).
 * Incluimos el [proceso descrito por el cliente](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Proceso-descrito-por-el-cliente).
 * Creamos la [HU 4](https://github.com/ELGRANJ2014/INF225P201G21/issues/4) y la [HU 5](https://github.com/ELGRANJ2014/INF225P201G21/issues/5) y empezamos a trabajar sobre la primera
-* Para el desarrollo de la HU 4 tuvimos que solucionar problemas del proyecto anterior. Concluidos éstos se logró (...) . Falta:
+* Para el desarrollo de la HU 4 tuvimos que solucionar problemas del proyecto anterior. Concluidos éstos se logró crear un formulario para que usuarios se registren con nombre y contraseña, además se pudo crear el formato de los datos de usuario para ser enviados a la base de datos, y también se creó un método para encriptar las contraseñas. Falta:
   * Definir roles de usuario.
   * Discriminar lo que cada tipo de usuario puede ver.
