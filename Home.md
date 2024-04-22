@@ -19,3 +19,5 @@ Welcome to the INF225P201G21 wiki!
 * Para el desarrollo de la HU 4 tuvimos que solucionar problemas del proyecto anterior. Concluidos éstos se logró crear un formulario para que usuarios se registren con nombre y contraseña, además se pudo crear el formato de los datos de usuario para ser enviados a la base de datos, y también se creó un método para encriptar las contraseñas. Falta:
   * Definir roles de usuario.
   * Discriminar lo que cada tipo de usuario puede ver.
+  * Mostrar en el menú al usuario correctamente ingresado.
+  * enlazar la base de datos con el formulario de login.
