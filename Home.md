@@ -21,3 +21,9 @@ Welcome to the INF225P201G21 wiki!
   * Discriminar lo que cada tipo de usuario puede ver.
   * Mostrar en el menú al usuario correctamente ingresado.
   * enlazar la base de datos con el formulario de login.
+
+## H3
+* Realización de la [HU 6](https://github.com/ELGRANJ2014/INF225P201G21/issues/6)
+![Captura de pantalla 2024-05-10 235204](https://github.com/ELGRANJ2014/INF225P201G21/assets/128939926/3457b7be-eb28-4a9a-b2cf-82cac3db9803)
+* **Importante**: esta HU está en la branch agendarHora, próximamente uniremos todo.
+* El código de las pruebas está incompleto, pero presenta las bases
