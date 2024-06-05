@@ -19,9 +19,22 @@ A continuación se presenta una evaluación del proyecto desde un punto de vista
 
 * Usabilidad:
 
-   * explicación
-   * se aborda o no
-   * trade-offs
+   * En el contexto sobre el que se está trabajando para el proyecto, se encuentra en un entorno donde
+     donde la implicación con la tecnología es bastante técnica en algunos ámbitos, pero para el caso
+     actual, más bien el manejo de la tecnología es bien básica, por lo que uno de los requerimientos 
+     más importantes para el/la cliente/a es que la plataforma sea intuitiva y fácil de ocupar para todos
+     los usuarios.
+   * Para lograr esto se debe explicitar las posibles funciones del software con mensajes y referencias
+     claras, además de adaptar la interfaz usuaria de tal forma que se encuentre en un formato con el que
+     los usuarios estén más familiarizados y por ende puedan adaptarse a él de manera tanto natural como rápida.
+     Esto aún no es abordado en el proyecto, por lo que para aplicar este requerimiento se debe modificar
+     del lado del cliente, el estilo de la interfaz, para que así esta cumpla con ser intuitiva.
+   * Para la realización de este requerimiento, es necesario dejar de lado la capacidad de ser facilmente
+     desplegable, ya que para la realización de una interfaz intuitiva, se requiere de aplicar mayor esfuerzo
+     en la construcción del sistema y realizar las pruebas necesarias. Esto puede repercutir negativamente
+     al desarrollo del proyecto si es que no se maneja con cuidado, ya que esto podría provocar retrasos
+     en el desarrollo de otros componentes, quizá hasta más relevantes, del proyecto, lo que provocaría más
+     tiempo de desarrollo de este.
 
 * Disponibilidad:
 
