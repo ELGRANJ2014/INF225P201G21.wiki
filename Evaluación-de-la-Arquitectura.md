@@ -40,6 +40,6 @@ A continuación se presenta una evaluación del proyecto desde un punto de vista
 
    * Es menester que la aplicación esté siempre operativa pues es de suma importancia para la atención de los pacientes, quienes no pueden esperar. Se 
      deben evitar los fallos y prevenirlos, y en caso de que existan, la aplicación debe recuperarse sin la necesidad de botarla.
-   * se aborda o no
+   * Aún no se ha abordado.  Para esto podemos implementar herramientas de monitoreo que nos alerten cuando los errores ocurran, además de generar estadísticas del rendimiento. También debemos discernir sobre realizar una solución compleja o simple por cada apartado, viendo si conviene más un proceso simple que prevenga errores o uno complejo que funcione mejor, pero comprometa la funcionalidad.
    * Al implementar esto disminuimos la fiabilidad (Reliability) que nos dice que disminuimos la cantidad de errores y los que hay los corregimos, 
      disminuyendo las funcionalidades o botando el sistema, también comprometemos la integridad y consistencia de los datos.
