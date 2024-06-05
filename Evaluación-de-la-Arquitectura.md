@@ -1,1 +1,1 @@
-asdasda
+A continuación se presenta una evaluación del proyecto desde un punto de vista de *concerns* del cliente
