@@ -29,7 +29,7 @@ A continuación se presenta una evaluación del proyecto desde un punto de vista
      los usuarios estén más familiarizados y por ende puedan adaptarse a él de manera tanto natural como rápida.
      Esto aún no es abordado en el proyecto, por lo que para aplicar este requerimiento se debe modificar
      del lado del cliente, el estilo de la interfaz, para que así esta cumpla con ser intuitiva.
-   * Para la realización de este requerimiento, es necesario dejar de lado la capacidad de ser facilmente
+   * Para la realización de este requerimiento, es necesario dejar de lado la capacidad de ser fácilmente
      desplegable, ya que para la realización de una interfaz intuitiva, se requiere de aplicar mayor esfuerzo
      en la construcción del sistema y realizar las pruebas necesarias. Esto puede repercutir negativamente
      al desarrollo del proyecto si es que no se maneja con cuidado, ya que esto podría provocar retrasos
@@ -38,6 +38,8 @@ A continuación se presenta una evaluación del proyecto desde un punto de vista
 
 * Disponibilidad:
 
-   * explicación
+   * Es menester que la aplicación esté siempre operativa pues es de suma importancia para la atención de los pacientes, quienes no pueden esperar. Se 
+     deben evitar los fallos y prevenirlos, y en caso de que existan, la aplicación debe recuperarse sin la necesidad de botarla.
    * se aborda o no
-   * trade-offs
+   * Al implementar esto disminuimos la fiabilidad (Reliability) que nos dice que disminuimos la cantidad de errores y los que hay los corregimos, 
+     disminuyendo las funcionalidades o botando el sistema, también comprometemos la integridad y consistencia de los datos.
