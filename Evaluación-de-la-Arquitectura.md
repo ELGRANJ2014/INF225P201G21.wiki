@@ -2,18 +2,18 @@ A continuación se presenta una evaluación del proyecto desde un punto de vista
 
 * Seguridad:
 
-** explicación
-** se aborda o no
-** trade-offs
+   * explicación
+   * se aborda o no
+   * trade-offs
 
 * Usabilidad:
 
-** explicación
-** se aborda o no
-** trade-offs
+   * explicación
+   * se aborda o no
+   * trade-offs
 
 * tercer concern
 
-** explicación
-** se aborda o no
-** trade-offs
+   * explicación
+   * se aborda o no
+   * trade-offs
