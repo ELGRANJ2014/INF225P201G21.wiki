@@ -12,7 +12,7 @@ A continuación se presenta una evaluación del proyecto desde un punto de vista
    * se aborda o no
    * trade-offs
 
-* tercer concern
+* Disponibilidad:
 
    * explicación
    * se aborda o no
