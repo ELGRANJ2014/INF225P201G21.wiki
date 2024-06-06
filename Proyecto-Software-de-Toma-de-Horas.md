@@ -44,3 +44,4 @@ Recursos y otros:
 Recursos para Ingeniería de Software:
 
 * [Retrospectiva](Retrospectiva)
+* [Evaluación de la Arquitectura](Evaluación-de-la-Arquitectura)
