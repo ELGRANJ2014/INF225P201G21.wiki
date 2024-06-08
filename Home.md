@@ -33,3 +33,7 @@ Welcome to the INF225P201G21 wiki!
 * Por hacer:
   * Implementar pruebas para el otro endpoint
   * Los códigos 404 al parecer tienen que ver con problemas para acceder a la API. Lo solucionaremos.
+
+## H4
+* [Evaluación de la arquitectura](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Evaluaci%C3%B3n-de-la-Arquitectura)
+* [Iteración de HU's](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Iteraci%C3%B3n-de-HU's)
