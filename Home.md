@@ -37,4 +37,4 @@ Welcome to the INF225P201G21 wiki!
 ## H4
 * [Evaluación de la arquitectura](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Evaluaci%C3%B3n-de-la-Arquitectura)
 * [Iteración de HU's](https://github.com/ELGRANJ2014/INF225P201G21/wiki/Iteraci%C3%B3n-de-HU's)
-* [Video](url)
+* [Video][(url)](https://youtu.be/4dtYw8ZKrbc)
