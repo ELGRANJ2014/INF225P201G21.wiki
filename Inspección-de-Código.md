@@ -10,4 +10,8 @@ En esta *issue* se pide corregir el orden de un *label* de tal manera que esta s
 
 ![revision_3](https://github.com/ELGRANJ2014/INF225P201G21/assets/112111234/4cb1c261-d256-4880-b022-bdc83035197b)
 
-En esta *issue* se
+En esta *issue* se pide borrar código comentado y que no es ocupado en el sistema, esto es crucial quitarlo ya que esto, a pesar de no ser usado por el código, este si es procesado para luego ser ignorado, lo que a la larga llega a afectar el rendimiento del sistema si es que esto no se soluciona, además esto podría producir confusiones para posteriores mantenimientos.
+
+Para corregir ambos *issues* se nos recomienda una estructura del label para mejorar la legibilidad y directamente borrar los comentarios antes mencionados. Todas estas recomendaciones serán tomadas para la mejora del código.
+
+Cabe destacar que los *issues* relacionados a la seguridad no son abordados a pesar de su prioridad, ya que están relacionados a quitar las contraseñas usadas para acceder a la base de datos, y esto no puede ser posible ya que si se hace esto, no se podrá interactuar con la BD para el correcto funcionamiento del sistema.
