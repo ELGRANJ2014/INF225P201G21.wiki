@@ -8,3 +8,6 @@ En la imagen anterior se puede apreciar el resultado general de la inspección h
 
 En esta *issue* se pide corregir el orden de un *label* de tal manera que esta sea más clara e intuitiva, esto es necesario ser abordado ya que este error puede desencadenar en un mal diseño de la interfaz usuaria, lo que produce que esta sea menos intuitiva, además esto puede afectar negativamente a la futura mantención del sistema, debido a la mala legibilidad del código.
 
+![revision_3](https://github.com/ELGRANJ2014/INF225P201G21/assets/112111234/4cb1c261-d256-4880-b022-bdc83035197b)
+
+En esta *issue* se
