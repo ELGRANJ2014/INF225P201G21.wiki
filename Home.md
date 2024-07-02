@@ -42,3 +42,7 @@ Welcome to the INF225P201G21 wiki!
 ## H5
 * [Inspección de Código](Inspección-de-Código)
 * [Pruebas de Carga](Pruebas-de-Carga)
+* Para las pruebas de carga se usó la branch AgendarHora con los siguientes endpoints:
+  * GET localhost:5010/Paciente/
+  * GET localhost:5010/Paciente/{id}
+  * Patch localhost:5010/Paciente/{id}
