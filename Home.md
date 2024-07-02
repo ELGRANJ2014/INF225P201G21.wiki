@@ -40,5 +40,5 @@ Welcome to the INF225P201G21 wiki!
 * [Video](https://youtu.be/4dtYw8ZKrbc)
 
 ## H5
-* []()
+* [Inspección de Código](Inspección-de-Código)
 * []()
